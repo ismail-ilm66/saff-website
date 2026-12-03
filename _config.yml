@@ -1,0 +1,5 @@
+# GitHub Pages runs Jekyll by default. The site is plain HTML, so Jekyll only
+# copies files; this list keeps the working notes off the published site.
+exclude:
+  - README.md
+  - FUTURE_POLICY.md

@@ -1,0 +1,7 @@
+# app-ads.txt for Saff (app.saff.prayer)
+# No ads yet. When AdMob is added, replace this comment with the line from
+# AdMob > Apps > View all apps > app-ads.txt, for example:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+#
+# AdMob only reads this file at the ROOT of the developer website domain
+# (see README.md, "Ads: app-ads.txt").
